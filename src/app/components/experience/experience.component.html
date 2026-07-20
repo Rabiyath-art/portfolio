@@ -1,0 +1,55 @@
+<section id="experience" class="experience-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-badge shadow-sm">
+                Experience
+            </span>
+
+            <h2 class="section-title mt-3">
+                Professional Journey
+            </h2>
+
+            <p class="section-subtitle">
+                My experience in building scalable applications and modern interfaces.
+            </p>
+
+        </div>
+
+        <div class="timeline">
+            @for (item of experiences; track item.company; let i = $index) {
+            <div class="timeline-item" [class.right]="i % 2 !== 0">
+                <div class="timeline-dot"></div>
+                <div class="timeline-chip">
+                    {{ item.duration }}
+                </div>
+
+                <div class="experience-card">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+
+                        <div>
+                            <h4>{{ item.company }}</h4>
+                            <h6>{{ item.role }}</h6>
+                        </div>
+                    </div>
+
+                    <p class="location">
+                        📍 {{ item.location }}
+                    </p>
+
+                    <p class="description">
+                        {{ item.description }}
+                    </p>
+
+                </div>
+            </div>
+            }
+
+        </div>
+    </div>
+</section>

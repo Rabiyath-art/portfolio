@@ -1,0 +1,60 @@
+.skills-section {
+    background: #f8fafc;
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.section-subtitle {
+    color: #6b7280;
+    max-width: 600px;
+    margin: auto;
+}
+
+.skill-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 32px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    border-color: #5b5cf0;
+}
+
+.skill-icon {
+    width: 60px;
+    height: 60px;
+    background: #f1f5f9;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+}
+
+.tech-badge {
+    background: #f3f4f6;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #374151;
+}
+
+@media (max-width: 768px) {
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .skill-card {
+        padding: 24px;
+    }
+}

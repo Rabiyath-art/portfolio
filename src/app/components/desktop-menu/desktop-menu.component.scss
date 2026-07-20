@@ -1,0 +1,58 @@
+.desktop-menu {
+    position: fixed;
+    top: 50%;
+    right: 28px;
+    transform: translateY(-50%);
+    gap: 18px;
+    padding: 18px 12px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
+
+.desktop-menu::before {
+    content: "";
+    position: absolute;
+    top: 80px;
+    bottom: 80px;
+    width: 1px;
+    background: #e5e7eb;
+}
+
+.desktop-menu a {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    text-decoration: none;
+    transition: 0.3s ease;
+    z-index: 2;
+}
+
+.desktop-menu a.active {
+    background: #5b5cf0;
+    color: white;
+}
+
+.desktop-menu a.active i {
+    color: white;
+}
+
+.desktop-menu a:hover {
+    background: #5b5cf0;
+    color: white;
+    transform: scale(1.08);
+}
+
+@media (max-width: 991px) {
+
+    .desktop-menu {
+        display: none !important;
+    }
+
+}

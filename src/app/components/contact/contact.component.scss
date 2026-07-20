@@ -1,0 +1,52 @@
+.contact-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.contact-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    padding: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background: #f8f9fa;
+}
+
+.contact-item mat-icon,
+.contact-item i {
+    width: 50px;
+    height: 50px;
+    background: #eef2ff;
+    color: #6366f1;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 22px;
+}
+
+.contact-item h5 {
+    margin-bottom: 6px;
+}
+
+.contact-item a {
+    color: #6b7280;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #6366f1;
+}

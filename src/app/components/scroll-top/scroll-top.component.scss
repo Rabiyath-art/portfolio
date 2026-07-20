@@ -1,0 +1,28 @@
+.scroll-top-btn {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #5b5cf0;
+    color: white;
+    cursor: pointer;
+
+    z-index: 999;
+
+    box-shadow: 0 10px 25px rgba(91, 92, 240, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+.scroll-top-btn mat-icon {
+    font-size: 28px;
+    width: 28px;
+    height: 28px;
+}

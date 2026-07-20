@@ -1,0 +1,75 @@
+<section id="projects" class="projects-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-badge shadow-sm">
+                Projects
+            </span>
+
+            <h2 class="section-title mt-3">
+                Featured Projects
+            </h2>
+
+            <p class="section-subtitle">
+                Some of the products and applications I have built.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @for (project of projects; track project.title) {
+
+            <div class="col-lg-6">
+
+                <div class="project-card">
+
+                    <span class="project-category">
+                        {{ project.category }}
+                    </span>
+
+                    <h3>
+                        {{ project.title }}
+                    </h3>
+
+                    <p class="project-description">
+                        {{ project.description }}
+                    </p>
+
+                    <div class="tech-stack">
+
+                        @for (tech of project.technologies; track tech) {
+
+                        <span class="tech-pill">
+                            {{ tech }}
+                        </span>
+
+                        }
+
+                    </div>
+
+                    <div class="project-actions">
+
+                        <a href="{{ project.github }}">
+                            GitHub →
+                        </a>
+
+                        <a href="{{ project.live }}">
+                            Live Demo →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
