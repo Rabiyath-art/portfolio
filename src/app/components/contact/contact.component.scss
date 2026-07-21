@@ -3,13 +3,6 @@
     background: #ffffff;
 }
 
-.contact-card {
-    background: white;
-    border: 1px solid #e5e7eb;
-    border-radius: 24px;
-    padding: 40px;
-}
-
 .contact-item {
     display: flex;
     align-items: center;
@@ -17,6 +10,14 @@
     padding: 20px;
     border-radius: 16px;
     transition: 0.3s;
+
+    h6 {
+        color: #6366f1;
+    }
+
+    a {
+        font-size: 14px;
+    }
 }
 
 .contact-item:hover {
@@ -30,11 +31,9 @@
     background: #eef2ff;
     color: #6366f1;
     border-radius: 12px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     font-size: 22px;
 }
 

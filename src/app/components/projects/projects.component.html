@@ -22,47 +22,33 @@
 
             @for (project of projects; track project.title) {
 
-            <div class="col-lg-6">
+            <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
+                <mat-card class="project-card shadow-sm bg-white h-100">
+                    <div class="project-image">
+                        <img [src]="project.image" [alt]="project.title">
+                        <div class="project-overlay">
+                            <span class="project-category">
+                                {{ project.category }}
+                            </span>
 
-                <div class="project-card">
-
-                    <span class="project-category">
-                        {{ project.category }}
-                    </span>
-
-                    <h3>
-                        {{ project.title }}
-                    </h3>
-
-                    <p class="project-description">
-                        {{ project.description }}
-                    </p>
-
-                    <div class="tech-stack">
-
-                        @for (tech of project.technologies; track tech) {
-
-                        <span class="tech-pill">
-                            {{ tech }}
-                        </span>
-
-                        }
+                        </div>
 
                     </div>
 
-                    <div class="project-actions">
+                    <div class="project-content">
 
-                        <a href="{{ project.github }}">
-                            GitHub →
-                        </a>
+                        <h5 class="fw-semibold">{{ project.title }}</h5>
 
-                        <a href="{{ project.live }}">
-                            Live Demo →
-                        </a>
+                        <p class="project-description">
+                            {{ project.description }}
+                        </p>
 
+                        <div class="tech-stack">
+                            {{ project.technologies.join(' | ') }}
+                        </div>
                     </div>
 
-                </div>
+                </mat-card>
 
             </div>
 

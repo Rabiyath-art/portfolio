@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { GradientBallComponent } from '../gradient-ball/gradient-ball.component';
 
 @Component({
   selector: 'app-about',
-  imports: [],
+  imports: [GradientBallComponent],
   templateUrl: './about.component.html',
   styleUrl: './about.component.scss'
 })

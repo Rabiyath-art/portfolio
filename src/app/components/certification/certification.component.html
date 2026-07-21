@@ -1,0 +1,56 @@
+<section id="certifications" class="certifications-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-badge shadow-sm">
+                Certifications
+            </span>
+
+            <h2 class="section-title mt-3">
+                Learning & Certifications
+            </h2>
+
+            <p class="section-subtitle">
+                Courses and certifications that strengthened my technical skills.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @for (certificate of certificates; track certificate.title) {
+
+            <div class="col-lg-4">
+                <div class="certificate-card text-center bg-white">
+                    <div class="certificate-icon text-white d-flex align-items-center justify-content-center">
+                        <i [class]="certificate.icon"></i>
+                    </div>
+
+                    <h5 class="fw-semibold">{{ certificate.title }}</h5>
+
+                    <p class="provider">
+                        {{ certificate.provider }}
+                    </p>
+
+                    <div class="d-flex align-items-center gap-2 justify-content-center">
+                        <span class="certificate-year">
+                            {{ certificate.year }}
+                        </span>
+
+                        <a [href]="certificate.link" target="_blank" class="view-btn">
+                            View Certificate
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>

@@ -1,9 +1,7 @@
-<section id="experience" class="experience-section">
+<section id="experience" class="experience-section bg-white">
 
     <div class="container">
-
         <div class="text-center mb-5">
-
             <span class="section-badge shadow-sm">
                 Experience
             </span>
@@ -20,7 +18,10 @@
 
         <div class="timeline">
             @for (item of experiences; track item.company; let i = $index) {
-            <div class="timeline-item" [class.right]="i % 2 !== 0">
+            <div class="timeline-item" [class.right]="i % 2 !== 0"
+                [attr.data-aos]="i % 2 === 0 ? 'fade-right' : 'fade-left'" data-aos-duration="1000"
+                data-aos-once="true">
+
                 <div class="timeline-dot"></div>
                 <div class="timeline-chip">
                     {{ item.duration }}
@@ -38,14 +39,18 @@
                         </div>
                     </div>
 
-                    <p class="location">
-                        📍 {{ item.location }}
+                    <p class="location d-flex align-items-center justify-content-end gap-1">
+                        <mat-icon class="text-danger">location_on</mat-icon>
+                        {{ item.location }}
                     </p>
 
                     <p class="description">
                         {{ item.description }}
                     </p>
-
+                    <hr />
+                    <div class="experience-skills d-flex flex-wrap">
+                        {{ item.skills.join(' | ') }}
+                    </div>
                 </div>
             </div>
             }

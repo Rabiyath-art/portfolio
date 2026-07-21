@@ -1,9 +1,7 @@
 <section id="skills" class="skills-section py-5">
 
     <div class="container">
-
         <div class="text-center mb-5">
-
             <span class="section-badge shadow-sm">
                 Expertise
             </span>
@@ -15,49 +13,32 @@
             <p class="section-subtitle">
                 Technologies and tools I use to build modern web applications.
             </p>
-
         </div>
 
         <div class="row g-4">
-
             @for (skill of skills; track skill.title) {
-
-            <div class="col-lg-6">
-
+            <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
                 <div class="skill-card shadow-sm">
-
                     <div class="d-flex align-items-center gap-3 mb-4">
-
                         <div class="skill-icon">
-                            {{ skill.icon }}
+                            <mat-icon>{{ skill.icon }}</mat-icon>
                         </div>
-
-                        <h4 class="mb-0">
+                        <h4 class="mb-0 fw-semibold">
                             {{ skill.title }}
                         </h4>
-
                     </div>
 
                     <div class="d-flex flex-wrap gap-2">
-
-                        @for (tech of skill.technologies; track tech) {
-
+                        @for (tech of skill.technologies; track tech.name) {
                         <span class="tech-badge">
-                            {{ tech }}
+                            <i [class]="tech.icon || 'fas fa-code'"></i>
+                            <span style="font-size: 12px;">{{ tech.name }}</span>
                         </span>
-
                         }
-
                     </div>
-
                 </div>
-
             </div>
-
             }
-
         </div>
-
     </div>
-
 </section>

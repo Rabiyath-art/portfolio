@@ -1,8 +1,5 @@
 .experience-section {
-    padding: 120px 0;
-    background: linear-gradient(180deg,
-            #f8f9fc 0%,
-            #ffffff 100%);
+    padding: 60px 0;
 }
 
 .timeline {
@@ -38,16 +35,36 @@
     text-align: left;
 }
 
+// .timeline-dot {
+//     position: absolute;
+//     top: 65px;
+//     right: -14px;
+//     width: 28px;
+//     height: 28px;
+//     border-radius: 50%;
+//     background: #6366f1;
+//     border: 5px solid #fff;
+//     box-shadow: 0 0 0 8px rgba(99, 102, 241, 0.15);
+// }
+
 .timeline-dot {
     position: absolute;
     top: 65px;
     right: -14px;
+
     width: 28px;
     height: 28px;
+
     border-radius: 50%;
+
     background: #6366f1;
     border: 5px solid #fff;
+
     box-shadow: 0 0 0 8px rgba(99, 102, 241, 0.15);
+
+    z-index: 2;
+
+    animation: pulse 2s infinite;
 }
 
 .timeline-item.right .timeline-dot {
@@ -57,19 +74,20 @@
 .timeline-chip {
     display: inline-flex;
     align-items: center;
-    padding: 8px 18px;
+    padding: 5px 15px;
     border-radius: 999px;
     background: rgba(99, 102, 241, 0.1);
     color: #6366f1;
     font-size: 12px;
-    font-weight: 700;
+    font-weight: 600;
     border: 1px solid #c7d2fe;
     backdrop-filter: blur(10px);
     margin-bottom: 18px;
 }
 
 .experience-card {
-    background: rgba(255, 255, 255, 0.85);
+    // background: rgba(255, 255, 255, 0.85);
+    background: rgba(239, 239, 254, 0.25);
     border: 1px solid rgba(229, 231, 235, 0.8);
     border-radius: 24px;
     padding: 28px;
@@ -87,13 +105,13 @@
 .company-header {
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 10px;
 }
 
 .company-icon {
     width: 60px;
     height: 60px;
-    border-radius: 18px;
+    border-radius: 10px;
     background: linear-gradient(135deg, #6366f1, #8b5cf6);
     color: white;
     display: flex;
@@ -105,24 +123,48 @@
 
 .company-header h4 {
     margin: 0;
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 700;
 }
 
 .company-header h6 {
     margin-top: 4px;
     color: #6366f1;
-}
-
-.location {
-    margin-top: 20px;
-    color: #6b7280;
+    font-size: 14px;
 }
 
 .description {
     margin-top: 14px;
     color: #4b5563;
-    line-height: 1.8;
+}
+
+.experience-skills {
+    gap: 10px;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #6f63f3;
+    text-align: left;
+}
+
+@keyframes pulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0 rgba(99, 102, 241, 0.5),
+            0 0 0 8px rgba(99, 102, 241, 0.15);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 15px rgba(99, 102, 241, 0),
+            0 0 0 8px rgba(99, 102, 241, 0.15);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(99, 102, 241, 0),
+            0 0 0 8px rgba(99, 102, 241, 0.15);
+    }
 }
 
 @media (max-width: 768px) {
