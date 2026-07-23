@@ -6,7 +6,6 @@
 /e2e/test-output/
 /.angular/
 .angular/
-/public/resume/resume.pdf
 
 # Node modules and dependency files
 /node_modules/

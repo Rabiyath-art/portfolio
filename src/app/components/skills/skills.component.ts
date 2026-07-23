@@ -14,7 +14,7 @@ export class SkillsComponent {
             title: 'Frontend Development',
             icon: 'code',
             technologies: [
-                { name: 'Angular 18+', icon: 'fab fa-angular' },
+                { name: 'Angular 19', icon: 'fab fa-angular' },
                 { name: 'Angular Material', icon: 'fab fa-angular' },
                 { name: 'Astro', icon: 'fab fa-code' },
                 { name: 'React', icon: 'fab fa-react' },
