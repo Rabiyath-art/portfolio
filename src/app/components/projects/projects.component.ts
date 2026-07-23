@@ -14,7 +14,7 @@ export class ProjectsComponent {
         {
             title: 'LazyPickaxe',
             category: 'Crypto Mining Platform',
-            image: '/images/lp.jpg',
+            image: '/images/lp.webp',
             highlights: [
                 'Built a crypto mining rig rental platform using Angular and Astro.',
                 'Integrated Bitcoin and Lightning Network payment workflows.',
@@ -36,7 +36,7 @@ export class ProjectsComponent {
         {
             title: 'Jamku Dashboard',
             category: 'Business Dashboard',
-            image: '/images/jamku-dashboard.jpg',
+            image: '/images/jamku-dashboard.webp',
             highlights: [
                 'Developed an admin dashboard for employee and task management.',
                 'Implemented attendance, stage, and work tracking modules.',
@@ -55,7 +55,7 @@ export class ProjectsComponent {
         {
             title: 'Social CRM',
             category: 'Customer Support System',
-            image: '/images/scrm.jpg',
+            image: '/images/scrm.webp',
             highlights: [
                 'Developed a customer support platform with ticket management.',
                 'Integrated chatbot, conversation, and post scheduling modules.',
@@ -74,7 +74,7 @@ export class ProjectsComponent {
         {
             title: 'City Mobile',
             category: 'Second-Hand Mobile Sales Platform',
-            image: '/images/city-mobile-kiosk.jpg',
+            image: '/images/city-mobile-kiosk.webp',
             highlights: [
                 'Developed a kiosk-based application for buying and selling second-hand mobile phones.',
                 'Built the complete admin dashboard for managing products, customers, inventory, and orders.',
@@ -95,7 +95,7 @@ export class ProjectsComponent {
         {
             title: 'Xent',
             category: 'Money Transfer Platform',
-            image: '/images/mondey-transfer-xent.jpg',
+            image: '/images/mondey-transfer-xent.webp',
             highlights: [
                 'Developed a secure international money transfer platform.',
                 'Implemented multilingual support and responsive interfaces.',

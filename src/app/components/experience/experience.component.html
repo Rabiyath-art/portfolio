@@ -19,7 +19,7 @@
         <div class="timeline">
             @for (item of experiences; track item.company; let i = $index) {
             <div class="timeline-item" [class.right]="i % 2 !== 0"
-                [attr.data-aos]="i % 2 === 0 ? 'fade-right' : 'fade-left'" data-aos-duration="1000"
+                [attr.data-aos]="i % 2 === 0 ? 'fade-right' : 'fade-left'" data-aos-duration="800"
                 data-aos-once="true">
 
                 <div class="timeline-dot"></div>

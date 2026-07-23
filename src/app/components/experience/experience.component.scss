@@ -179,6 +179,37 @@
     }
 }
 
+// @media (max-width: 768px) {
+
+//     .timeline::before {
+//         left: 24px;
+//     }
+
+//     .timeline-item,
+//     .timeline-item.right {
+//         width: 100%;
+//         left: 0;
+//         text-align: left;
+//         padding-left: 70px;
+//         padding-right: 20px;
+//     }
+
+//     .timeline-dot,
+//     .timeline-item.right .timeline-dot {
+//         left: 10px;
+//     }
+
+//     .experience-card {
+//         padding: 22px;
+//     }
+
+//     .company-icon {
+//         width: 50px;
+//         height: 50px;
+//         font-size: 20px;
+//     }
+// }
+
 @media (max-width: 768px) {
 
     .timeline::before {
@@ -207,5 +238,26 @@
         width: 50px;
         height: 50px;
         font-size: 20px;
+    }
+
+    /* NEW */
+
+    .company-header {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .company-header h4,
+    .company-header h6 {
+        text-align: left;
+    }
+
+    .location {
+        justify-content: flex-start !important;
+        margin-top: 10px;
+    }
+
+    .experience-skills {
+        text-align: left;
     }
 }
