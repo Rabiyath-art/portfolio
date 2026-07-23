@@ -19,25 +19,28 @@ export class DesktopMenuComponent {
         { id: 'contact', icon: 'fas fa-envelope' }
     ];
 
+    ngOnInit(): void {
+        this.onScroll();
+    }
+
     @HostListener('window:scroll')
     onScroll(): void {
 
-        this.menuItems.forEach(item => {
+        const scrollPosition = window.scrollY + 200;
+
+        for (const item of this.menuItems) {
 
             const section = document.getElementById(item.id);
 
-            if (section) {
+            if (!section) continue;
 
-                const top = section.offsetTop - 150;
-                const bottom = top + section.offsetHeight;
-
-                if (window.scrollY >= top && window.scrollY < bottom) {
-                    this.activeSection = item.id;
-                }
-
+            if (
+                scrollPosition >= section.offsetTop &&
+                scrollPosition < section.offsetTop + section.offsetHeight
+            ) {
+                this.activeSection = item.id;
+                break;
             }
-
-        });
-
+        }
     }
 }

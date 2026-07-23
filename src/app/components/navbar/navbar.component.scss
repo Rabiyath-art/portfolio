@@ -31,10 +31,11 @@
     font-size: 15px;
     font-weight: 500;
     position: relative;
-    transition: 0.3s;
+    transition: .3s ease;
 }
 
-.nav-link:hover {
+.nav-link:hover,
+.nav-link.active {
     color: #5b5cf0;
 }
 
@@ -46,10 +47,11 @@
     width: 0;
     height: 2px;
     background: #5b5cf0;
-    transition: 0.3s;
+    transition: .3s;
 }
 
-.nav-link:hover::after {
+.nav-link:hover::after,
+.nav-link.active::after {
     width: 100%;
 }
 
@@ -81,9 +83,9 @@
 
 @media (min-width: 992px) {
 
-    .navbar-nav {
-        display: none;
-    }
+    // .navbar-nav {
+    //     display: none;
+    // }
 
     .navbar-toggler {
         display: none;

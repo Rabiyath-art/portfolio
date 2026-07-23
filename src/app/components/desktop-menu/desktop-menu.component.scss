@@ -30,13 +30,14 @@
     justify-content: center;
     color: #64748b;
     text-decoration: none;
-    transition: 0.3s ease;
-    z-index: 2;
+    transition: all .3s ease;
 }
 
 .desktop-menu a.active {
-    background: #5b5cf0;
-    color: white;
+    background: linear-gradient(135deg, #5b5cf0, #7c3aed);
+    color: #fff;
+    transform: scale(1.12);
+    box-shadow: 0 8px 20px rgba(91, 92, 240, .35);
 }
 
 .desktop-menu a.active i {
