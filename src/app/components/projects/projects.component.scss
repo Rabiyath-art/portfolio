@@ -96,3 +96,49 @@
     font-weight: 600;
     font-size: 12px;
 }
+
+.project-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0;
+    margin-bottom: 0;
+    flex: 1;
+}
+
+.project-highlights li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #4b5563;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.check-icon {
+    color: #22c55e;
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.show-more-wrapper {
+    margin-top: 8px;
+}
+
+.show-more-btn {
+    color: #6366f1 !important;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 4px 8px;
+    transition: all .3s ease;
+}
+
+.show-more-btn mat-icon {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+    transition: transform .3s ease;
+}

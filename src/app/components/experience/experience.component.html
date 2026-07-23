@@ -44,9 +44,18 @@
                         {{ item.location }}
                     </p>
 
-                    <p class="description">
-                        {{ item.description }}
-                    </p>
+                    <div class="experience-points">
+
+                        @for(point of item.highlights; track point) {
+
+                        <div class="point">
+                            <mat-icon>check_circle</mat-icon>
+                            <span>{{ point }}</span>
+                        </div>
+
+                        }
+
+                    </div>
                     <hr />
                     <div class="experience-skills d-flex flex-wrap">
                         {{ item.skills.join(' | ') }}

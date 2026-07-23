@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { MatCardModule } from '@angular/material/card';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
     selector: 'app-projects',
-    imports: [CommonModule, MatCardModule],
+    imports: [CommonModule, MatCardModule, MatIconModule],
     templateUrl: './projects.component.html',
     styleUrl: './projects.component.scss'
 })
@@ -14,8 +15,21 @@ export class ProjectsComponent {
             title: 'LazyPickaxe',
             category: 'Crypto Mining Platform',
             image: '/images/lp.jpg',
-            description: 'Mining rig rental platform with real-time analytics, payment integration and SEO optimization.',
-            technologies: ['Angular', 'Astro', 'Type Script', 'WebSockets'],
+            highlights: [
+                'Built a crypto mining rig rental platform using Angular and Astro.',
+                'Integrated Bitcoin and Lightning Network payment workflows.',
+                'Implemented real-time dashboards with ECharts and WebSockets.',
+                'Optimized the application with SSR and SEO best practices.',
+                'Developed responsive UI with a seamless rental and payment experience.'
+            ],
+            technologies: [
+                'Angular',
+                'Astro',
+                'TypeScript',
+                'WebSockets',
+                'ECharts',
+                'Spring Boot API'
+            ],
             live: 'https://lazypickaxe.com'
         },
 
@@ -23,8 +37,18 @@ export class ProjectsComponent {
             title: 'Jamku Dashboard',
             category: 'Business Dashboard',
             image: '/images/jamku-dashboard.jpg',
-            description: 'Attendance, task, stage, and team management dashboard with analytics.',
-            technologies: ['Angular', 'Angular Material', 'REST API'],
+            highlights: [
+                'Developed an admin dashboard for employee and task management.',
+                'Implemented attendance, stage, and work tracking modules.',
+                'Built interactive analytics dashboards with Angular Material.',
+                'Added advanced filtering, search, and responsive layouts.'
+            ],
+            technologies: [
+                'Angular',
+                'Angular Material',
+                'REST API',
+                'TypeScript'
+            ],
             live: ''
         },
 
@@ -32,19 +56,64 @@ export class ProjectsComponent {
             title: 'Social CRM',
             category: 'Customer Support System',
             image: '/images/scrm.jpg',
-            description: 'Help desk with chatbot, ticketing system, and post scheduling.',
-            technologies: ['Angular', 'Laravel', 'MySQL'],
+            highlights: [
+                'Developed a customer support platform with ticket management.',
+                'Integrated chatbot, conversation, and post scheduling modules.',
+                'Built responsive UI and connected Laravel REST APIs.',
+                'Improved workflow management for customer support teams.'
+            ],
+            technologies: [
+                'Angular',
+                'Laravel',
+                'MySQL',
+                'REST API'
+            ],
+            live: ''
+        },
+
+        {
+            title: 'City Mobile',
+            category: 'Second-Hand Mobile Sales Platform',
+            image: '/images/city-mobile-kiosk.jpg',
+            highlights: [
+                'Developed a kiosk-based application for buying and selling second-hand mobile phones.',
+                'Built the complete admin dashboard for managing products, customers, inventory, and orders.',
+                'Implemented mobile buy-back and resale workflows with real-time inventory management.',
+                'Integrated Laravel REST APIs for authentication, product management, and transactions.',
+                'Designed responsive Angular interfaces to deliver a seamless user experience.'
+            ],
+            technologies: [
+                'Angular',
+                'Laravel',
+                'MySQL',
+                'REST API',
+                'Bootstrap'
+            ],
             live: ''
         },
 
         {
             title: 'Xent',
-            category: 'Money Transfer',
-            image: '/images/lp.jpg',
-            description: 'Digital money transfer platform with multilingual support.',
-            technologies: ['Angular', 'REST API'],
-            github: '#',
+            category: 'Money Transfer Platform',
+            image: '/images/mondey-transfer-xent.jpg',
+            highlights: [
+                'Developed a secure international money transfer platform.',
+                'Implemented multilingual support and responsive interfaces.',
+                'Integrated REST APIs for transaction and user management.',
+                'Built reusable Angular components for better maintainability.'
+            ],
+            technologies: [
+                'Angular',
+                'REST API',
+                'TypeScript'
+            ],
             live: 'https://www.xentworld.com'
         }
     ];
+
+    expandedProjects: { [key: string]: boolean } = {};
+
+    toggleProject(title: string) {
+        this.expandedProjects[title] = !this.expandedProjects[title];
+    }
 }

@@ -15,117 +15,97 @@ export class ExperienceComponent {
             role: 'Angular Developer',
             duration: 'Apr 2025 - Present',
             location: 'Madurai',
-            description:
-                'Designed landing pages, posters, banners, and contributed to the Vidhvaa web application.',
+            highlights: [
+                'Developed the LazyPickaxe crypto mining platform using Angular and Astro.',
+                'Integrated Spring Boot REST APIs for mining workflows and user management.',
+                'Built real-time dashboards using ECharts and WebSockets.',
+                'Implemented SSR, SEO optimization, and Bitcoin/Lightning payment workflows.',
+                'Developed the Jamku Admin Dashboard with attendance, task, stage, and analytics modules.'
+            ],
             skills: [
-                'Angular',
-                'React',
-                'Astro',
-                'Node JS',
-                'MongoDB',
-                'Express Js',
-                'TypeScript',
-                'Bootstrap',
-                'SCSS',
-                'N8N',
-                'Docker',
-                'Figma'
+                'Angular', 'React', 'Astro', 'Node.js', 'MongoDB',
+                'Express.js', 'TypeScript', 'Bootstrap', 'SCSS',
+                'Docker', 'N8N', 'Figma'
             ]
         },
+
         {
             company: 'NB Media Tech',
             role: 'Angular Developer',
             duration: 'Jan 2025 - Apr 2025',
             location: 'Madurai',
-            description:
-                'Built responsive interfaces and collaborated with the team to deliver high-quality solutions.',
+            highlights: [
+                'Designed and developed landing pages for business websites.',
+                'Created posters and banners for marketing campaigns.',
+                'Contributed to the UI/UX design of the Vidhvaa Web Application.',
+                'Worked closely with the development team to deliver quality solutions.'
+            ],
             skills: [
                 'Angular',
+                'Razorpay ',
                 'HTML',
                 'CSS',
-                'JavaScript'
+                'JavaScript',
+                'Figma'
             ]
         },
+
         {
             company: 'Sirahu Technologies & Profit.co',
             role: 'UI Developer',
             duration: 'Sep 2024 - Jan 2025',
             location: 'Madurai',
-            description:
-                'Developed Dofe and corporate websites using Angular, PHP, HTML, and CSS.',
+            highlights: [
+                'Developed new features for the Profit.co web application using Angular.',
+                'Built responsive UI components and reusable modules.',
+                'Implemented feature enhancements based on business requirements.'
+            ],
             skills: [
                 'Angular',
-                'PHP',
-                'MySQL',
+                'TypeScript',
                 'HTML',
-                'CSS'
+                'CSS',
+                'REST API'
             ]
         },
+
         {
             company: 'Bracezin Technologies',
             role: 'Full Stack Developer',
             duration: 'Apr 2023 - Sep 2024',
             location: 'Madurai',
-            description:
-                'Worked on Social CRM, City Mobile, Xent, and Jamku dashboard.',
+            highlights: [
+                'Developed Xent Money Transfer Platform using Angular.',
+                'Built the City Mobile user kiosk application and admin panel using Angular and Laravel.',
+                'Developed Social CRM with ticket management, chatbot and post scheduling.',
+                'Worked on frontend, backend and REST API integration.'
+            ],
             skills: [
                 'Angular',
                 'Laravel',
-                'Node.js',
-                'MongoDB',
+                'MySQL',
                 'REST API'
             ]
         },
+
         {
             company: 'HandBuilt Apps',
             role: 'Frontend Developer',
-            duration: 'July 2019 - Aug 2020',
+            duration: 'Jul 2019 - Aug 2020',
             location: 'Sivakasi',
-            description:
-                'Worked on Social CRM, City Mobile, Xent, and Jamku dashboard.',
+            highlights: [
+                'Developed the Dofe news and blogging platform using WordPress and PHP.',
+                'Built the Gresam corporate website using HTML and CSS.',
+                'Created responsive user interfaces for multiple client projects.'
+            ],
             skills: [
-                'HTML',
-                'CSS',
+                'HTML5',
+                'CSS3',
                 'Bootstrap',
-                'JavaScript'
+                'JavaScript',
+                'WordPress',
+                'PHP'
             ]
         }
     ];
-    // experiences = [
-    //     {
-    //         company: 'Chrono Data Trends',
-    //         role: 'Angular Developer',
-    //         duration: 'Apr 2025 - Present',
-    //         location: 'Madurai',
-    //         description: 'Designed landing pages, posters, banners, and contributed to the Vidhvaa web application.'
-    //     },
-    //     {
-    //         company: 'NB Media Tech',
-    //         role: 'Angular Developer',
-    //         duration: 'Jan 2025 - Apr 2025',
-    //         location: 'Madurai',
-    //         description: 'Built responsive interfaces and collaborated with the team to deliver high-quality solutions.'
-    //     },
-    //     {
-    //         company: 'Sirahu Technologies & Profit.co',
-    //         role: 'UI Developer',
-    //         duration: 'Sep 2024 - Jan 2025',
-    //         location: 'Madurai',
-    //         description: 'Developed Dofe and corporate websites using Angular, PHP, HTML, and CSS.'
-    //     },
-    //     {
-    //         company: 'Bracezin Technologies',
-    //         role: 'Full Stack Developer',
-    //         duration: 'Apr 2023 - Sep 2024',
-    //         location: 'Madurai',
-    //         description: 'Worked on Social CRM, City Mobile, Xent, and Jamku dashboard.'
-    //     },
-    //     {
-    //         company: 'HandBuilt Apps',
-    //         role: 'Frontend Developer',
-    //         duration: 'July 2019 - Aug 2020',
-    //         location: 'Sivakasi',
-    //         description: 'Worked on Social CRM, City Mobile, Xent, and Jamku dashboard.'
-    //     }
-    // ];
 }

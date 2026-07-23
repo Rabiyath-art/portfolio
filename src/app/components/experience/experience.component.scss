@@ -146,6 +146,35 @@
     text-align: left;
 }
 
+.experience-points {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.point {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    text-align: left;
+}
+
+.point mat-icon {
+    color: #6366f1;
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.point span {
+    color: #4b5563;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
 @keyframes pulse {
 
     0% {

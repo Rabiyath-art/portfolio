@@ -39,10 +39,49 @@
 
                         <h5 class="fw-semibold">{{ project.title }}</h5>
 
-                        <p class="project-description">
+                        <!-- <p class="project-description">
                             {{ project.description }}
-                        </p>
+                        </p> -->
 
+                        <!-- <ul class="project-highlights">
+                            @for (item of project.highlights; track item) {
+                            <li>
+                                <mat-icon class="check-icon">check_circle</mat-icon>
+                                <span>{{ item }}</span>
+                            </li>
+                            }
+                        </ul>
+                         -->
+
+                        <ul class="project-highlights">
+                            @for (
+                            item of (expandedProjects[project.title]
+                            ? project.highlights
+                            : project.highlights.slice(0, 3));
+                            track item
+                            ) {
+                            <li>
+                                <mat-icon class="check-icon">check_circle</mat-icon>
+                                <span>{{ item }}</span>
+                            </li>
+                            }
+                        </ul>
+
+                        @if (project.highlights.length > 3) {
+                        <div class="show-more-wrapper">
+                            <button class="show-more-btn bg-white border-0 d-inline-flex align-items-center gap-1" (click)="toggleProject(project.title)">
+                                <span>
+                                    {{ expandedProjects[project.title] ? 'Show Less' : 'Show More' }}
+                                </span>
+
+                                <mat-icon>
+                                    {{ expandedProjects[project.title] ? 'keyboard_arrow_up' : 'keyboard_arrow_down' }}
+                                </mat-icon>
+
+                            </button>
+
+                        </div>
+                        }
                         <div class="tech-stack">
                             {{ project.technologies.join(' | ') }}
                         </div>
