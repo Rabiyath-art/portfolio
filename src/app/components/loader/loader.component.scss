@@ -1,0 +1,130 @@
+.loader-container {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: linear-gradient(135deg, #0f172a, #111827, #1e293b);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.logo-loader {
+    position: relative;
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    box-shadow:
+        0 0 30px rgba(59, 130, 246, .5),
+        0 0 60px rgba(6, 182, 212, .3);
+
+    animation: pulse 2s infinite;
+}
+
+.orbit {
+    position: absolute;
+    border: 2px solid rgba(255, 255, 255, .15);
+    border-radius: 50%;
+}
+
+.orbit1 {
+    width: 140px;
+    height: 140px;
+    animation: rotate 6s linear infinite;
+}
+
+.orbit2 {
+    width: 180px;
+    height: 180px;
+    animation: rotateReverse 8s linear infinite;
+}
+
+.orbit::before {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #38bdf8;
+    border-radius: 50%;
+    top: -7px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+h2 {
+    margin-top: 35px;
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+p {
+    margin-top: 10px;
+    color: #94a3b8;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateReverse {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        box-shadow:
+            0 0 25px rgba(59, 130, 246, .4),
+            0 0 60px rgba(6, 182, 212, .25);
+    }
+
+    50% {
+        transform: scale(1.08);
+        box-shadow:
+            0 0 45px rgba(59, 130, 246, .8),
+            0 0 90px rgba(6, 182, 212, .45);
+    }
+}
