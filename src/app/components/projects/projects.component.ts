@@ -12,6 +12,35 @@ import { MatIconModule } from '@angular/material/icon';
 export class ProjectsComponent {
     projects = [
         {
+            title: 'Foodie',
+            category: 'Food Delivery & Restaurant Platform',
+            image: '/images/foodie.webp',
+
+            highlights: [
+                'Built a modern food delivery platform using React, TypeScript and Bootstrap.',
+                'Developed restaurant discovery, categories, collections, offers and restaurant detail pages.',
+                'Implemented reusable restaurant and food menu components with dynamic cart interactions.',
+                'Built a global shopping cart using React Context API with quantity management and persistent cart data.',
+                'Implemented dynamic billing with subtotal, delivery fee, GST, discounts and total calculation.',
+                'Developed checkout and order tracking workflows with live delivery status simulation and interactive map tracking.',
+                'Created responsive UI with reusable components and mobile-friendly layouts.',
+                'Integrated React Router for navigation between restaurants, cart, checkout and order tracking pages.'
+            ],
+
+            technologies: [
+                'React 19',
+                'TypeScript',
+                'React Router',
+                'Context API',
+                'Bootstrap',
+                'Leaflet',
+                'REST API',
+                'LocalStorage'
+            ],
+
+            live: 'foodie.vercel.app'
+        },
+        {
             title: 'LazyPickaxe',
             category: 'Crypto Mining Platform',
             image: '/images/lp.webp',
