@@ -142,3 +142,33 @@
     height: 18px;
     transition: transform .3s ease;
 }
+
+.project-tags {
+    gap: 8px;
+}
+
+.project-category,
+.project-type {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+
+.project-category {
+    background: rgba(255, 255, 255, 0.9);
+    color: #222;
+}
+
+.project-type {
+    background: rgba(20, 20, 20, 0.8);
+    color: white;
+}
+
+.project-type.personal {
+    background: #e23744;
+    color: white;
+}

@@ -27,9 +27,17 @@
                     <div class="project-image">
                         <img [src]="project.image" [alt]="project.title">
                         <div class="project-overlay">
-                            <span class="project-category">
-                                {{ project.category }}
-                            </span>
+                            <div class="project-tags d-flex flex-wrap">
+
+                                <span class="project-category">
+                                    {{ project.category }}
+                                </span>
+
+                                <span class="project-type" [class.personal]="project.type === 'Personal Project'">
+                                    {{ project.type }}
+                                </span>
+
+                            </div>
 
                         </div>
 
@@ -69,7 +77,8 @@
 
                         @if (project.highlights.length > 3) {
                         <div class="show-more-wrapper">
-                            <button class="show-more-btn bg-white border-0 d-inline-flex align-items-center gap-1" (click)="toggleProject(project.title)">
+                            <button class="show-more-btn bg-white border-0 d-inline-flex align-items-center gap-1"
+                                (click)="toggleProject(project.title)">
                                 <span>
                                     {{ expandedProjects[project.title] ? 'Show Less' : 'Show More' }}
                                 </span>

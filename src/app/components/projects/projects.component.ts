@@ -14,7 +14,8 @@ export class ProjectsComponent {
         {
             title: 'Foodie',
             category: 'Food Delivery & Restaurant Platform',
-            image: '/images/foodie.webp',
+            type: 'Personal Project',
+            image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
 
             highlights: [
                 'Built a modern food delivery platform using React, TypeScript and Bootstrap.',
@@ -43,6 +44,7 @@ export class ProjectsComponent {
         {
             title: 'LazyPickaxe',
             category: 'Crypto Mining Platform',
+            type: 'Professional Project',
             image: '/images/lp.webp',
             highlights: [
                 'Built a crypto mining rig rental platform using Angular and Astro.',
@@ -65,6 +67,7 @@ export class ProjectsComponent {
         {
             title: 'Jamku Dashboard',
             category: 'Business Dashboard',
+            type: 'Professional Project',
             image: '/images/jamku-dashboard.webp',
             highlights: [
                 'Developed an admin dashboard for employee and task management.',
@@ -84,6 +87,7 @@ export class ProjectsComponent {
         {
             title: 'Social CRM',
             category: 'Customer Support System',
+            type: 'Professional Project',
             image: '/images/scrm.webp',
             highlights: [
                 'Developed a customer support platform with ticket management.',
@@ -103,6 +107,7 @@ export class ProjectsComponent {
         {
             title: 'City Mobile',
             category: 'Second-Hand Mobile Sales Platform',
+            type: 'Professional Project',
             image: '/images/city-mobile-kiosk.webp',
             highlights: [
                 'Developed a kiosk-based application for buying and selling second-hand mobile phones.',
@@ -124,6 +129,7 @@ export class ProjectsComponent {
         {
             title: 'Xent',
             category: 'Money Transfer Platform',
+            type: 'Professional Project',
             image: '/images/mondey-transfer-xent.webp',
             highlights: [
                 'Developed a secure international money transfer platform.',
