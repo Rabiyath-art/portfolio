@@ -12,6 +12,38 @@ import { MatIconModule } from '@angular/material/icon';
 export class ProjectsComponent {
     projects = [
         {
+            title: 'Crypto Price Tracker',
+            category: 'Cryptocurrency Market Dashboard',
+            type: 'Personal Project',
+            image: 'https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=1200&q=80',
+            highlights: [
+                'Developed a modern cryptocurrency tracking application using React 19 and Vite.',
+                'Integrated the CoinGecko REST API to display live prices, market capitalization, trading volume, and 24-hour price changes.',
+                'Implemented detailed cryptocurrency pages with interactive historical price charts using Chart.js.',
+                'Built a Favorites module using React Context API and LocalStorage for persistent user preferences.',
+                'Created a responsive landing page featuring modern UI, glassmorphism effects, animated statistics, and reusable React components.',
+                'Added cryptocurrency search, filtering, loading indicators, error handling, and responsive card-based layouts.',
+                'Implemented React Router navigation with dedicated pages for Landing, Dashboard, Coin Details, and Favorites.',
+                'Designed a fully responsive interface using Bootstrap 5, custom CSS, and React Icons for an enhanced user experience.'
+            ],
+
+            technologies: [
+                'React 19',
+                'Vite',
+                'JavaScript (ES6+)',
+                'React Router',
+                'Context API',
+                'Bootstrap 5',
+                'Chart.js',
+                'Axios',
+                'CoinGecko API',
+                'React Icons',
+                'LocalStorage'
+            ],
+
+            live: 'cryptopricetrackerr.vercel.app'
+        },
+        {
             title: 'Foodie',
             category: 'Food Delivery & Restaurant Platform',
             type: 'Personal Project',
@@ -39,7 +71,7 @@ export class ProjectsComponent {
                 'LocalStorage'
             ],
 
-            live: 'foodie.vercel.app'
+            live: 'https://ecommerce-enm6.vercel.app/'
         },
         {
             title: 'LazyPickaxe',
@@ -150,5 +182,18 @@ export class ProjectsComponent {
 
     toggleProject(title: string) {
         this.expandedProjects[title] = !this.expandedProjects[title];
+    }
+
+    openProject(url: string) {
+        if (!url) return;
+
+        if (
+            !url.startsWith('http://') &&
+            !url.startsWith('https://')
+        ) {
+            url = 'https://' + url;
+        }
+
+        window.open(url, '_blank');
     }
 }

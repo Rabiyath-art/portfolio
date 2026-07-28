@@ -23,7 +23,9 @@
             @for (project of projects; track project.title) {
 
             <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
-                <mat-card class="project-card shadow-sm bg-white h-100">
+                <!-- <mat-card class="project-card shadow-sm bg-white h-100"> -->
+                <mat-card class="project-card shadow-sm bg-white h-100" [class.clickable]="project.live"
+                    (click)="openProject(project.live)">
                     <div class="project-image">
                         <img [src]="project.image" [alt]="project.title">
                         <div class="project-overlay">
